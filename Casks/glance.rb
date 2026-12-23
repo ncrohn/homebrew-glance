@@ -22,5 +22,7 @@ cask "glance" do
     "~/.glance",
     "~/Library/Application Support/com.escapementlabs.glance",
     "~/Library/Caches/com.escapementlabs.glance",
+    "~/Library/Preferences/com.escapementlabs.glance.plist",
+    "~/Library/WebKit/com.escapementlabs.glance",
   ]
 end
