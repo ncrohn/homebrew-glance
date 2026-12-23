@@ -1,6 +1,6 @@
 cask "glance" do
-  version "0.16.1"
-  sha256 "e1d79d12a27a44124265f0bd423297a63b646c0677b585886f70347d1f6f508e"
+  version "0.17.0"
+  sha256 "063698c0443368ae5a17c1ca7e371178a75e3ed4c1d2b8e1b3c4f175dc465384"
 
   url "https://github.com/ncrohn/glance/releases/download/v#{version}/Glance_#{version}_aarch64.dmg"
   name "Glance"
